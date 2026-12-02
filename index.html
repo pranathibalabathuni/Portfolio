@@ -218,7 +218,7 @@
                             <i class="fa-solid fa-quote-left text-cyan-500/40"></i> Personal Summary
                         </h3>
                         <p class="text-gray-300 leading-relaxed text-sm sm:text-base">
-                            I am a Computer Science undergraduate at <strong class="text-white">IIT Dharwad</strong> with hands-on experience in full-stack web development and data-driven analytical frameworks. 
+                            I am a Computer Science undergraduate at <strong class="text-white">IIT Dharwad</strong> with hands-on experience in full-stack web development and data-driven analytical frameworks.
                         </p>
                         <p class="text-gray-300 leading-relaxed text-sm sm:text-base mt-4">
                             Genuinely passionate about solving hard problems with optimal data structures & algorithms, building reliable, scalable software, and applying machine learning to real-world impact.
@@ -256,7 +256,7 @@
                             </span>
                         </div>
                         <p class="text-gray-400 text-sm mb-4">Grade: <span class="text-white font-semibold">7.63 CPI</span></p>
-                        
+
                         <!-- Coursework Chips -->
                         <div class="mt-4 pt-4 border-t border-gray-800">
                             <span class="text-xs font-semibold uppercase tracking-wider text-gray-400 block mb-2">Key Coursework:</span>
@@ -326,60 +326,47 @@
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
                             <div>
                                 <h3 class="text-xl font-bold text-white group-hover:text-cyan-400 transition-colors">Data Science Intern</h3>
-                                <p class="text-cyan-400 font-medium">Dvara E-Registry</p>
+                                <p class="text-cyan-400 font-medium">Dvara E-Registry <span class="text-gray-400 font-normal text-xs">(Dvara Co-op)</span></p>
                             </div>
                             <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-950/80 text-cyan-300 text-xs font-semibold border border-cyan-800 w-fit">
-                                <i class="fa-regular fa-calendar text-xs"></i> June 2026 - Present
+                                <i class="fa-regular fa-calendar text-xs"></i> June 2026 - November 2026
                             </span>
                         </div>
 
                         <ul class="space-y-3 text-gray-300 text-sm sm:text-base">
                             <li class="flex items-start gap-2">
                                 <i class="fa-solid fa-caret-right text-cyan-400 mt-1"></i>
-                                <span>Built an <strong>end-to-end price forecasting and analysis system</strong> in Python for 7 vegetables across 20+ Odisha markets, joining PostgreSQL price data (3,500+ daily observations per market) with daily weather data from 30+ locations.[cite: 2]</span>
+                                <span>Built a three-phase <strong>weather–commodity price analysis, market reduction, volatility, and forecasting framework</strong> for Odisha wholesale vegetable markets, integrating PostgreSQL daily modal prices with 30 market weather archives (16,432 rows across 2021–2025) and a 78-pair readiness audit.</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <i class="fa-solid fa-caret-right text-cyan-400 mt-1"></i>
-                                <span>Trained and benchmarked <strong>5 ML models</strong> (Random Forest, Extra Trees, XGBoost, LightGBM, CatBoost) across 4 feature configurations for 1–14 day horizons, with a <strong>leakage-safe design</strong> (training-only thresholds, chronological splits, runtime leakage audit).[cite: 2]</span>
+                                <span>Removed secular drift via <strong>OLS linear detrending</strong> and screened weather drivers across 7 crops using Pearson, Spearman, Kendall, Mutual Information, and Distance Correlation with partial correlation, VIF checks, Decision Tree regime thresholds, STL residual shock flags, and automated PDF/Word briefings.</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <i class="fa-solid fa-caret-right text-cyan-400 mt-1"></i>
-                                <span>Tested whether weather and volatility features improve tomato price forecasts on 274 held-out days; found <strong>no significant gain</strong> (+0.5% MAE, paired Wilcoxon p = 0.38) and showed that models without price history underperformed a naive baseline (MAE ~1,246 vs 335).[cite: 2]</span>
+                                <span>Implemented two-stage market reduction using <strong>PCA + K-Means</strong>, <strong>r &ge; 0.90</strong> redundancy filtering, and Haversine geo-weather hierarchical subclustering (<strong>0.4 Price Sim + 0.4 Weather Sim &minus; 0.2 Norm Geo Dist</strong>), cutting Tomato markets from 7 to 2 hubs (71.4% reduction).</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <i class="fa-solid fa-caret-right text-cyan-400 mt-1"></i>
-                                <span>Quantified weather–price associations using <strong>HAC regression, block-bootstrap confidence intervals and Benjamini-Hochberg FDR correction</strong>, e.g., low humidity linked to ~33% lower tomato prices at Baripada (Cohen’s d = −0.88).[cite: 2]</span>
+                                <span>Evaluated 8 Baripada commodities (2017–2026) via log-return volatility (Tomato leading at <strong>20.33%</strong>), daily price-change variance <strong>Var(&Delta;P)</strong>, STL decomposition, MAD &ge; 3 shock checks, 32 Kruskal-Wallis tests, and 4 Brown-Forsythe tests confirming significant heteroskedasticity (<strong>p = 0.0000*</strong>).</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <i class="fa-solid fa-caret-right text-cyan-400 mt-1"></i>
-                                <span>Delivered a <strong>14-section Streamlit dashboard</strong> with SHAP explainability, backtesting, date-based forecasts and PDF/HTML/CSV reports, plus an automated test suite and a data-readiness report covering ~78 commodity–market pairs.[cite: 2]</span>
-                            </li>
-                            <li class="flex items-start gap-2">
-                                <i class="fa-solid fa-caret-right text-cyan-400 mt-1"></i>
-                                <span>Developed a comprehensive <strong>commodity price-weather analysis framework</strong> combining market price data with weather variables, utilizing STL decomposition and statistical analysis.[cite: 2]</span>
-                            </li>
-                            <li class="flex items-start gap-2">
-                                <i class="fa-solid fa-caret-right text-cyan-400 mt-1"></i>
-                                <span>Implemented <strong>K-Means and Hierarchical Clustering</strong> algorithms to group price-similar markets and streamline market selection for deeper analysis.[cite: 2]</span>
-                            </li>
-                            <li class="flex items-start gap-2">
-                                <i class="fa-solid fa-caret-right text-cyan-400 mt-1"></i>
-                                <span>Built <strong>weather-impact dashboards</strong> (precipitation/humidity binning, correlation metrics, peak/trough residuals) to uncover decision-ready forecasting signals.[cite: 2]</span>
+                                <span>Engineered a leakage-free 4-mode forecasting pipeline on Baripada Tomato (chronological 1,277 / 273 / 274 split; 203 candidate features; 6 tree ML families vs. Na&iuml;ve and ARIMA) with permutation importance, FDR-adjusted block-bootstrap regimes (+55.6% to &minus;53.5%), skill audits, interactive dashboards, and unit tests (<strong>40/48 passing</strong>).</span>
                             </li>
                         </ul>
 
                         <div class="flex flex-wrap gap-2 mt-6 pt-4 border-t border-gray-800/80">
-                            <span class="text-xs px-2.5 py-1 rounded bg-gray-800 text-cyan-300">Python</span>
-                            <span class="text-xs px-2.5 py-1 rounded bg-gray-800 text-cyan-300">Time-Series Forecasting</span>
-                            <span class="text-xs px-2.5 py-1 rounded bg-gray-800 text-cyan-300">Feature Engineering</span>
-                            <span class="text-xs px-2.5 py-1 rounded bg-gray-800 text-cyan-300">Statistical Testing (HAC, Bootstrap, FDR)</span>
-                            <span class="text-xs px-2.5 py-1 rounded bg-gray-800 text-cyan-300">Model Evaluation</span>
-                            <span class="text-xs px-2.5 py-1 rounded bg-gray-800 text-cyan-300">SHAP</span>
-                            <span class="text-xs px-2.5 py-1 rounded bg-gray-800 text-cyan-300">SQL/PostgreSQL</span>
-                            <span class="text-xs px-2.5 py-1 rounded bg-gray-800 text-cyan-300">Streamlit</span>
-                            <span class="text-xs px-2.5 py-1 rounded bg-gray-800 text-cyan-300">STL Decomposition</span>
-                            <span class="text-xs px-2.5 py-1 rounded bg-gray-800 text-cyan-300">K-Means</span>
-                            <span class="text-xs px-2.5 py-1 rounded bg-gray-800 text-cyan-300">Hierarchical Clustering</span>
+                            <span class="text-xs px-2.5 py-1 rounded bg-gray-800 text-cyan-300">Python 3.12</span>
+                            <span class="text-xs px-2.5 py-1 rounded bg-gray-800 text-cyan-300">PostgreSQL</span>
+                            <span class="text-xs px-2.5 py-1 rounded bg-gray-800 text-cyan-300">OLS Detrending &amp; STL</span>
+                            <span class="text-xs px-2.5 py-1 rounded bg-gray-800 text-cyan-300">PCA + K-Means &amp; Hierarchical Clustering</span>
+                            <span class="text-xs px-2.5 py-1 rounded bg-gray-800 text-cyan-300">Kruskal-Wallis &amp; Brown-Forsythe</span>
+                            <span class="text-xs px-2.5 py-1 rounded bg-gray-800 text-cyan-300">Random Forest, Extra Trees, XGBoost, LightGBM, CatBoost, HistGB</span>
+                            <span class="text-xs px-2.5 py-1 rounded bg-gray-800 text-cyan-300">ARIMA &amp; Permutation Importance</span>
+                            <span class="text-xs px-2.5 py-1 rounded bg-gray-800 text-cyan-300">FDR &amp; Block Bootstrap</span>
+                            <span class="text-xs px-2.5 py-1 rounded bg-gray-800 text-cyan-300">SHAP &amp; Streamlit</span>
+                            <span class="text-xs px-2.5 py-1 rounded bg-gray-800 text-cyan-300">ReportLab, python-docx &amp; OpenPyXL</span>
                         </div>
                     </div>
                 </div>
@@ -398,22 +385,22 @@
                                 <p class="text-blue-400 font-medium">Zetheta <span class="text-gray-400 font-normal text-xs">(FinTech Startup)</span></p>
                             </div>
                             <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-950/80 text-blue-300 text-xs font-semibold border border-blue-800 w-fit">
-                                <i class="fa-regular fa-calendar text-xs"></i> Apr 2025 - Jun 2025[cite: 2]
+                                <i class="fa-regular fa-calendar text-xs"></i> Apr 2025 - Jun 2025
                             </span>
                         </div>
 
                         <ul class="space-y-3 text-gray-300 text-sm sm:text-base">
                             <li class="flex items-start gap-2">
                                 <i class="fa-solid fa-caret-right text-blue-400 mt-1"></i>
-                                <span>Built scalable, AI-supported <strong>student and employer dashboards</strong> using React.js and Laravel.[cite: 2]</span>
+                                <span>Built scalable, AI-supported <strong>student and employer dashboards</strong> using React.js and Laravel.</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <i class="fa-solid fa-caret-right text-blue-400 mt-1"></i>
-                                <span>Designed and optimized <strong>REST APIs using Laravel and Node.js</strong> with MySQL storage for secure financial & profile data transactions.[cite: 2]</span>
+                                <span>Designed and optimized <strong>REST APIs using Laravel and Node.js</strong> with MySQL storage for secure financial & profile data transactions.</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <i class="fa-solid fa-caret-right text-blue-400 mt-1"></i>
-                                <span>Collaborated on <strong>secure authentication workflows</strong> and end-to-end API integrations in a fast-paced startup setup.[cite: 2]</span>
+                                <span>Collaborated on <strong>secure authentication workflows</strong> and end-to-end API integrations in a fast-paced startup setup.</span>
                             </li>
                         </ul>
 
@@ -467,7 +454,7 @@
                             <span class="px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20 flex items-center gap-1.5">
                                 <i class="fa-solid fa-trophy text-xs"></i> Hackathon Finalist
                             </span>
-                            <span class="text-xs font-mono text-gray-400">Oct 2024[cite: 2]</span>
+                            <span class="text-xs font-mono text-gray-400">Oct 2024</span>
                         </div>
 
                         <h3 class="text-xl font-bold text-white mb-2 hover:text-cyan-400 transition-colors">
@@ -476,7 +463,7 @@
                         <p class="text-xs font-medium text-cyan-400 mb-3">Sleepless Coding Saga Hackathon 2024</p>
 
                         <p class="text-gray-300 text-sm leading-relaxed mb-4">
-                            Designed & implemented a live analytics dashboard displaying real-time court availability, scheduling, and facility usage insights. Developed and deployed prototype in a 36-hour sprint.[cite: 2]
+                            Designed & implemented a live analytics dashboard displaying real-time court availability, scheduling, and facility usage insights. Developed and deployed prototype in a 36-hour sprint.
                         </p>
                     </div>
 
@@ -508,7 +495,7 @@
                         <p class="text-xs font-medium text-cyan-400 mb-3">Flipr Labs Hackathon 27.2</p>
 
                         <p class="text-gray-300 text-sm leading-relaxed mb-4">
-                            Interactive chat UI built with React.js using WebSockets for instantaneous multi-user messaging. Engineered for reliable message delivery, active presence status, and a smooth user experience.[cite: 2]
+                            Interactive chat UI built with React.js using WebSockets for instantaneous multi-user messaging. Engineered for reliable message delivery, active presence status, and a smooth user experience.
                         </p>
                     </div>
 
@@ -531,7 +518,7 @@
                             <span class="px-3 py-1 rounded-full text-xs font-semibold bg-violet-500/10 text-violet-400 border border-violet-500/20 flex items-center gap-1.5">
                                 <i class="fa-solid fa-brain text-xs"></i> Deep Learning
                             </span>
-                            <span class="text-xs font-mono text-gray-400">May 2025[cite: 2]</span>
+                            <span class="text-xs font-mono text-gray-400">May 2025</span>
                         </div>
 
                         <h3 class="text-xl font-bold text-white mb-2 hover:text-cyan-400 transition-colors">
@@ -540,7 +527,7 @@
                         <p class="text-xs font-medium text-cyan-400 mb-3">Academic Research Project</p>
 
                         <p class="text-gray-300 text-sm leading-relaxed mb-4">
-                            End-to-end deep neural network classifier integrating text and visual data. Employed CNNs for spatial feature extraction and Transformers for textual features, fused to boost prediction accuracy.[cite: 2]
+                            End-to-end deep neural network classifier integrating text and visual data. Employed CNNs for spatial feature extraction and Transformers for textual features, fused to boost prediction accuracy.
                         </p>
                     </div>
 
@@ -552,6 +539,47 @@
                             <span class="text-xs px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 border border-gray-700">PyTorch</span>
                         </div>
                         <button onclick="openModal('project3')" class="w-full py-2.5 rounded-xl bg-gray-800/80 hover:bg-cyan-500/20 hover:text-cyan-300 border border-gray-700 hover:border-cyan-500/40 text-sm font-medium text-gray-200 transition-all flex items-center justify-center gap-2">
+                            View Details <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 4: Weather-Aware Retail Price & Demand Forecasting -->
+                <div class="project-card glass-card rounded-2xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-2" data-category="ml">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-full text-xs font-semibold bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 flex items-center gap-1.5">
+                                <i class="fa-solid fa-cloud-sun-rain text-xs"></i> B.Tech Project
+                            </span>
+                            <span class="text-xs font-mono text-gray-400">Nov 2026</span>
+                        </div>
+
+                        <h3 class="text-xl font-bold text-white mb-2 hover:text-cyan-400 transition-colors">
+                            Weather-Aware Retail Price &amp; Demand Forecasting
+                        </h3>
+                        <p class="text-xs font-medium text-cyan-400 mb-3">IIT Dharwad B.Tech Project • 6 Stores, 61 Items (161,587 Records)</p>
+
+                        <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                            Forecasts produce demand and MRP across 1, 7, 14, and 30-day horizons with leak-free past-only features, split-conformal intervals, detrended price experiments, and safety-stock support. HistGB-Poisson reaches 41.85% 1d WAPE (vs. 46.04% Croston-SBA).
+                        </p>
+                    </div>
+
+                    <div class="p-6 pt-0">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 border border-gray-700">Python</span>
+                            <span class="text-xs px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 border border-gray-700">HistGB-Poisson</span>
+                            <span class="text-xs px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 border border-gray-700">Conformal Intervals</span>
+                            <span class="text-xs px-2.5 py-1 rounded-md bg-gray-800 text-gray-300 border border-gray-700">Streamlit</span>
+                        </div>
+                        <div class="flex items-center gap-2 mb-3">
+                            <a href="https://github.com/pranathibalabathuni/retailforecast/" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 px-3 rounded-xl bg-gray-900 hover:bg-gray-800 border border-gray-700 text-xs font-medium text-gray-200 hover:text-cyan-300 transition-colors flex items-center justify-center gap-1.5">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <a href="https://retailforecast-uozbsow9dgcamzfkchp5ou.streamlit.app/" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 px-3 rounded-xl bg-cyan-500/10 hover:bg-cyan-500/20 border border-cyan-500/30 text-xs font-medium text-cyan-300 transition-colors flex items-center justify-center gap-1.5">
+                                <i class="fa-solid fa-up-right-from-square"></i> Live App
+                            </a>
+                        </div>
+                        <button onclick="openModal('project4')" class="w-full py-2.5 rounded-xl bg-gray-800/80 hover:bg-cyan-500/20 hover:text-cyan-300 border border-gray-700 hover:border-cyan-500/40 text-sm font-medium text-gray-200 transition-all flex items-center justify-center gap-2">
                             View Details <i class="fa-solid fa-arrow-right text-xs"></i>
                         </button>
                     </div>
@@ -955,6 +983,24 @@
                     </ul>
                 `,
                 tags: ["Python", "PyTorch", "CNNs", "Transformers", "NLP", "Computer Vision"]
+            },
+            project4: {
+                title: "Weather-Aware Retail Price & Demand Forecasting with Inventory Support",
+                subtitle: "B.Tech Project • IIT Dharwad (Nov 2026)",
+                content: `
+                    <p><strong>Overview:</strong> Evaluated whether daily weather improves produce demand and MRP forecasting across 161,587 daily records (61 items, 6 stores, 2024-01-01 to 2026-08-31) and translates forecasts into revenue and safety-stock guidance without assuming unknown opening stock.</p>
+                    <p><strong>Key Highlights:</strong></p>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>Demand Forecasting:</strong> HistGB-Poisson achieves 41.85% test WAPE at 1 day and 49.37% at 30 days (vs. 46.04% and 52.44% for Croston-SBA), with 90.4%–91.4% split-conformal coverage.</li>
+                        <li><strong>Price &amp; Detrending:</strong> Carrying last observed MRP forward beats learned models at all four horizons (0.630–9.786 MAE); tested positive-adjusted detrended pricing across price, demand, and weather-ablation models.</li>
+                        <li><strong>Weather &amp; Inventory Support:</strong> 12 of 13 weather variables correlate significantly with the demand index before seasonal control, dropping to 0 after controlling for month of year; computes safety stock (SS = z&sigma;&Sqrt;L) and September 2026 forecasts across 253 active series.</li>
+                    </ul>
+                    <p class="pt-2">
+                        <a href="https://github.com/pranathibalabathuni/retailforecast/" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline mr-4"><i class="fa-brands fa-github"></i> View Repository</a>
+                        <a href="https://retailforecast-uozbsow9dgcamzfkchp5ou.streamlit.app/" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline"><i class="fa-solid fa-up-right-from-square"></i> Open Streamlit Dashboard</a>
+                    </p>
+                `,
+                tags: ["Python", "HistGB-Poisson", "Random Forest", "Ridge-ARX", "Croston-SBA", "Conformal Prediction", "Streamlit"]
             }
         };
 
